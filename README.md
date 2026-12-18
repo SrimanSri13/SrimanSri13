@@ -4,7 +4,7 @@ I build websites and business software. My work ranges from a playschool website
 
 ## On GitHub
 
-- [Kiddies Planet](https://github.com/SrimanSri13/Kiddies-Planet) · An HTML and CSS website introducing a playschool, play area and party hall.
+- [Kiddies Planet](https://github.com/SrimanSri13/Kiddies-Planet) · [Live site](https://kiddiesplanet.in/) · An HTML and CSS website introducing a playschool, play area and party hall.
 - [ERP Inventory Management System](https://github.com/SrimanSri13/ERP-Inventory-Management-System) · A project outline for a React and Tailwind CSS inventory app covering purchases, sales and stock reports.
 
 ## Other projects
